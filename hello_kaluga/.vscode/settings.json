@@ -1,0 +1,17 @@
+{
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s2"
+  },
+  "idf.currentSetup": "/Users/fabio/.espressif/v6.0/esp-idf",
+  "idf.port": "/dev/tty.usbserial-31301",
+  "idf.openOcdConfigs": [
+    "board/esp32s2-kaluga-1.cfg"
+  ],
+  "clangd.path": "/Users/fabio/.espressif/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clangd",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=/Users/fabio/Downloads/Clase-1-20260808/ejemplos/hello_kaluga/build"
+  ],
+  "idf.flashType": "UART"
+}
